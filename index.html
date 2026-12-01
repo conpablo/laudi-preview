@@ -310,7 +310,7 @@ form button{justify-self:start;min-height:44px;padding:0 24px;border:0;border-ra
     { name: 'Agente de Dirección', title: 'Agente de Dirección', kind: 'own', r: 0.44,
       rows: [['Alta', 'Día Cum Laudi'], ['Reporta a', 'Dirección General'], ['Gobierno', GOV]] }
   ];
-  [['Adm. y Finanzas', 'Administración y Finanzas', 'Interbanking: saldos y movimientos, solo consulta'], ['Comercial', 'Comercial', 'a definir'],
+  [['Adm. y Finanzas', 'Administración y Finanzas', 'Bancos: saldos y movimientos, solo consulta'], ['Comercial', 'Comercial', 'a definir'],
    ['Operaciones', 'Operaciones', 'a definir'], ['Recursos Humanos', 'Recursos Humanos', 'a definir'],
    ['Tecnología', 'Tecnología', 'a definir'], ['Atención al cliente', 'Atención al cliente', 'a definir']
   ].forEach(function (a) {
@@ -475,7 +475,7 @@ form button{justify-self:start;min-height:44px;padding:0 24px;border:0;border-ra
 
     /* Gobierno: la base, justo debajo del organigrama. Cuatro reglas, cuatro piezas. */
     var slabG = new THREE.CylinderGeometry(0.72, 0.72, 0.36, 6);
-    [['Cuenta propia', -1, -1], ['Interbanking: solo consulta', 1, -1], ['Sin contraseñas', -1, 1], ['Canales cerrados', 1, 1]].forEach(function (r) {
+    [['Cuenta propia', -1, -1], ['Bancos: solo consulta', 1, -1], ['Sin contraseñas', -1, 1], ['Canales cerrados', 1, 1]].forEach(function (r) {
       var m = new THREE.Mesh(slabG, new THREE.MeshStandardMaterial({ color: C.slab, roughness: 0.85, flatShading: true }));
       m.position.set(r[1] * 0.95, LOW, r[2] * 0.95);
       m.add(new THREE.LineSegments(new THREE.EdgesGeometry(slabG), new THREE.LineBasicMaterial({ color: C.wire, transparent: true, opacity: 0.6 })));
